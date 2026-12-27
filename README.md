@@ -1,6 +1,20 @@
-# Peakron brand
+# Peakron press kit and brand assets
 
-Use these files when you write about Peakron, review it or link to it.
+Use these resources when you write about Peakron, review it or link to it.
+
+## Product description
+
+[Peakron](https://peakron.net/) is an AI-powered funscript generator, editor, and player for 2D and VR videos, supporting local and cloud processing, single-axis and 6-axis motion, and synchronized device playback.
+
+[Product overview](https://github.com/Peakron/peakron) · [Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=press) · [Release notes](https://github.com/Peakron/downloads/releases)
+
+## Product screenshots
+
+| Funscript editor | Synchronized playback |
+| --- | --- |
+| [![Peakron Studio with a selected passage of the motion curve](https://raw.githubusercontent.com/Peakron/guides/main/images/studio.webp)](https://github.com/Peakron/guides/blob/main/images/studio.webp) | [![Peakron player with video, motion curve and device settings](https://raw.githubusercontent.com/Peakron/guides/main/images/player-device-controls.webp)](https://github.com/Peakron/guides/blob/main/images/player-device-controls.webp) |
+
+[Video-to-funscript illustration](https://github.com/Peakron/.github/blob/main/profile/images/video-to-funscript.webp)
 
 ## Logo
 
