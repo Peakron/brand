@@ -4,7 +4,7 @@ Use these resources when you write about Peakron, review it or link to it.
 
 ## Product description
 
-[Peakron](https://peakron.net/) is an AI-powered funscript generator, editor, and player for 2D and VR videos, supporting local and cloud processing, single-axis and 6-axis motion, and synchronized device playback.
+[Peakron](https://peakron.net/) is a desktop app for creating, editing and playing funscripts for 2D and VR videos. You can import a script or generate one from video, adjust single-axis or 6-axis motion and sync playback with a compatible device.
 
 [Product overview](https://github.com/Peakron/peakron) · [Download Peakron](https://peakron.net/downloads?utm_source=github&utm_medium=referral&utm_campaign=peakron_desktop&utm_content=press) · [Release notes](https://github.com/Peakron/downloads/releases)
 
